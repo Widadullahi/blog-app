@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Environment variables
+.env
+
+# Runtime data
+*.log
+*.pid
+
+# OS generated files
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+
+# Optional: package-lock.json (some include it, some don't)
+# package-lock.json
